@@ -3,59 +3,95 @@
 
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Jazmín Aliaga | Backend Developer</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
     <header>
+        <img src="JA.png" alt="Jazmín Aliaga" class="profile-img">
         <h1>Jazmín Aliaga</h1>
-        <img src="JA.png" alt="Jazmín Aliaga" width="200">
-        <p>Backend Developer | Especialista en Python & Java</p>
+        <p class="subtitle">Backend Developer</p>
     </header>
 
-    <section>
-        <h2>Sobre mí</h2>
-        <p>Técnica Universitaria en Desarrollo de Software con enfoque en Backend. Experta en automatización de flujos
-            ETL y optimización de bases de datos. Apasionada por la ingeniería de datos.</p>
-    </section>
+    <main>
+        <section>
+            <h2>Sobre mí</h2>
+            <p>Técnica Universitaria en Desarrollo de Software enfocada en ingeniería de datos y desarrollo Backend. Experta en la automatización de flujos ETL, optimización de bases de datos relacionales y no relacionales, y diseño de arquitecturas eficientes. Apasionada por resolver problemas complejos mediante código limpio y mantenible.</p>
+        </section>
 
-    <section>
-        <h2>Mis Proyectos</h2>
-        <ul>
-            <li><strong>Simulador de Salarios:</strong> Motor de reglas financieras (Python/JS) para auditoría salarial.
-            </li>
-            <li><strong>Histolyze:</strong> Plataforma de compatibilidad médica con Spring Boot y seguridad.</li>
-            <li><strong>ERP Académico:</strong> Sistema multicapas (MVC) para gestión integral.</li>
-        </ul>
-    </section>
+        <section>
+            <h2>Mis Proyectos</h2>
+            <ul class="projects-grid">
+                <li>
+                    <strong>Simulador de Salarios</strong>
+                    <p>Motor de reglas financieras desarrollado en Python y JavaScript para auditorías salariales complejas.</p>
+                </li>
+                <li>
+                    <strong>Histolyze</strong>
+                    <p>Plataforma de compatibilidad médica construida con Spring Boot, garantizando altos estándares de seguridad y rendimiento.</p>
+                </li>
+                <li>
+                    <strong>ERP Académico</strong>
+                    <p>Sistema multicapas basado en el patrón MVC para la gestión integral de instituciones educativas.</p>
+                </li>
+            </ul>
+        </section>
 
-    <section>
-        <h2>Habilidades</h2>
-        <ul>
-            <li>Lenguajes: Java, Python, JavaScript.</li>
-            <li>Frameworks: Spring Boot, Hibernate.</li>
-            <li>Datos: ETL, XML/XSLT, MySQL, MongoDB.</li>
-        </ul>
-    </section>
+        <section>
+            <h2>Habilidades Técnicas</h2>
+            <div class="skills-container">
+                <div class="skills-category">
+                    <h3>Lenguajes y Frameworks</h3>
+                    <ul>
+                        <li>Java (Spring Boot, Hibernate)</li>
+                        <li>Python</li>
+                        <li>JavaScript</li>
+                    </ul>
+                </div>
+                <div class="skills-category">
+                    <h3>Datos y Herramientas</h3>
+                    <ul>
+                        <li>ETL, XML / XSLT</li>
+                        <li>MySQL, MongoDB, PostgreSQL</li>
+                        <li>Git, GitHub, Linux (WSL)</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
 
-    <section>
-        <h2>Contacto</h2>
-        <form action="mailto:jazmin.aliaga95@gmail.com" method="post" enctype="text/plain">
-            <label for="nombre">Nombre:</label><br>
-            <input type="text" id="nombre" name="nombre" placeholder="Tu nombre completo" required><br><br>
+        <section>
+            <h2>Educación & Formación</h2>
+            <ul class="education-list">
+                <li>
+                    <strong>Tecnicatura Universitaria en Desarrollo de Software</strong>
+                    <span class="date">Graduada - Mayo 2026</span>
+                </li>
+                <li>
+                    <strong>Especialización en Ingeniería de Datos & Automatización</strong>
+                    <span class="date">Formación Continua</span>
+                </li>
+            </ul>
+        </section>
 
-            <label for="email">Correo electrónico:</label><br>
-            <input type="email" id="email" name="email" placeholder="ejemplo@correo.com" required><br><br>
+        <section>
+            <h2>Contacto</h2>
+            <form action="mailto:jazmin.aliaga95@gmail.com" method="post" enctype="text/plain">
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Tu nombre completo" required>
 
-            <label for="mensaje">Mensaje:</label><br>
-            <textarea id="mensaje" name="mensaje" placeholder="Escribe tu consulta aquí..." rows="4"
-                required></textarea><br><br>
+                <label for="email">Correo electrónico:</label>
+                <input type="email" id="email" name="email" placeholder="ejemplo@correo.com" required>
 
-            <button type="submit">Enviar mensaje</button>
-        </form>
-    </section>
+                <label for="mensaje">Mensaje:</label>
+                <textarea id="mensaje" name="mensaje" placeholder="Escribe tu consulta aquí..." rows="4" required></textarea>
+
+                <button type="submit">Enviar mensaje</button>
+            </form>
+        </section>
+    </main>
 
 </body>
-
 </html>
