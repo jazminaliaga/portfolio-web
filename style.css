@@ -1,151 +1,153 @@
 :root {
-    --bg-main: #333333;          /* Gris Oscuro Solicitado */
-    --bg-darker: #242424;        /* Contraste Secundario */
-    --accent-color: #d28e9d;     /* Rosa Viejo (Acento Principal) */
-    --accent-dim: rgba(210, 142, 157, 0.15);
-    --border-color: #ead1d6;     /* Rosa Claro para Bordes */
-    --text-primary: #f0f0f0;    /* Textos Principales */
-    --text-muted: #e0e0e0;       /* Párrafos Legibles */
+  --bg-main: #333333;          /* Gris Oscuro Solicitado */
+  --bg-darker: #242424;        /* Contraste Secundario */
+  --accent-color: #d28e9d;     /* Rosa Viejo (Acento Principal) */
+  --accent-dim: rgba(210, 142, 157, 0.15);
+  --border-color: #ead1d6;     /* Rosa Claro para Bordes */
+  --text-primary: #f0f0f0;    /* Textos Principales */
+  --text-muted: #e0e0e0;       /* Párrafos Legibles */
 }
 
 html, body {
-    background-color: var(--bg-main) !important;
-    color: var(--text-primary) !important;
-    font-family: 'Poppins', sans-serif;
-    overflow-x: hidden;
+  background-color: var(--bg-main) !important;
+  color: var(--text-primary) !important;
+  font-family: 'Poppins', sans-serif;
+  overflow-x: hidden;
 }
 
 .font-mono {
-    font-family: 'JetBrains+Mono', monospace;
+  font-family: 'JetBrains Mono', monospace;
 }
 
 .fs-7 {
-    font-size: 0.85rem;
+  font-size: 0.85rem;
 }
 
 .bg-dark-custom {
-    background-color: var(--bg-main) !important;
+  background-color: var(--bg-main) !important;
 }
 
 .bg-darker-custom {
-    background-color: var(--bg-darker) !important;
+  background-color: var(--bg-darker) !important;
 }
 
 .border-secondary-custom {
-    border-color: rgba(234, 209, 214, 0.25) !important;
+  border-color: rgba(234, 209, 214, 0.25) !important;
 }
 
 /* TEXTOS E IDENTIDAD */
 .text-white {
-    color: var(--text-primary) !important;
+  color: var(--text-primary) !important;
 }
 
 .text-muted-custom {
-    color: var(--text-muted) !important;
+  color: var(--text-muted) !important;
 }
 
 .text-accent {
-    color: var(--accent-color) !important;
+  color: var(--accent-color) !important;
 }
 
 .bg-accent-dim {
-    background-color: var(--accent-dim) !important;
+  background-color: var(--accent-dim) !important;
 }
 
 /* EFECTOS DE DISEÑO */
 .text-gradient {
-    background: linear-gradient(45deg, var(--accent-color), var(--border-color));
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
+  background: linear-gradient(45deg, var(--accent-color), var(--border-color));
+  -webkit-background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
 }
 
 .line-accent {
-    width: 60px;
-    height: 4px;
-    background-color: var(--accent-color);
-    border-radius: 2px;
+  width: 60px;
+  height: 4px;
+  background-color: var(--accent-color);
+  border-radius: 2px;
 }
 
 /* HERO SECTION */
 .hero-section {
-    min-height: 80vh;
-    padding: 80px 0;
-    background-color: var(--bg-main) !important;
+  min-height: 80vh;
+  padding: 80px 0;
+  background-color: var(--bg-main) !important;
 }
 
 .custom-hero-img {
-    max-width: 100%;
-    height: auto;
-    border: 2px solid var(--border-color) !important;
+  max-width: 100%;
+  height: auto;
+  border: 2px solid var(--border-color) !important;
 }
 
 /* BOTONES */
 .btn-accent {
-    background-color: var(--accent-color) !important;
-    color: var(--bg-main) !important;
-    font-weight: 600;
-    border: 1px solid var(--accent-color) !important;
-    transition: all 0.3s ease;
+  background-color: var(--accent-color) !important;
+  color: var(--bg-main) !important;
+  font-weight: 600;
+  border: 1px solid var(--accent-color) !important;
+  transition: all 0.3s ease;
 }
 
 .btn-accent:hover {
-    background-color: transparent !important;
-    color: var(--accent-color) !important;
-    box-shadow: 0 0 15px rgba(210, 142, 157, 0.5);
+  background-color: transparent !important;
+  color: var(--accent-color) !important;
+  box-shadow: 0 0 15px rgba(210, 142, 157, 0.5);
 }
 
 .btn-outline-custom {
-    background-color: transparent !important;
-    color: var(--text-primary) !important;
-    border: 1px solid rgba(234, 209, 214, 0.4) !important;
-    transition: all 0.3s ease;
+  background-color: transparent !important;
+  color: var(--text-primary) !important;
+  border: 1px solid rgba(234, 209, 214, 0.4) !important;
+  transition: all 0.3s ease;
 }
 
 .btn-outline-custom:hover {
-    border-color: var(--accent-color) !important;
-    color: var(--accent-color) !important;
+  border-color: var(--accent-color) !important;
+  color: var(--accent-color) !important;
 }
 
 /* CARDS COMPONENTES */
 .custom-card {
-    background-color: var(--bg-main) !important;
-    border: 1px solid rgba(234, 209, 214, 0.25) !important;
-    transition: transform 0.3s ease, border-color 0.3s ease;
+  background-color: var(--bg-main) !important;
+  border: 1px solid rgba(234, 209, 214, 0.25) !important;
+  transition: transform 0.3s ease, border-color 0.3s ease;
 }
 
 .custom-card:hover {
-    transform: translateY(-5px);
-    border-color: var(--accent-color) !important;
+  transform: translateY(-5px);
+  border-color: var(--accent-color) !important;
 }
 
 .bg-badge-custom {
-    background-color: rgba(210, 142, 157, 0.15) !important;
-    border: 1px solid var(--accent-color) !important;
-    color: var(--accent-color) !important;
+  background-color: rgba(210, 142, 157, 0.15) !important;
+  border: 1px solid var(--accent-color) !important;
+  color: var(--accent-color) !important;
 }
 
 /* FORMULARIO */
 .custom-input {
-    background-color: var(--bg-darker) !important;
-    border: 1px solid rgba(234, 209, 214, 0.3) !important;
-    color: var(--text-primary) !important;
+  background-color: var(--bg-darker) !important;
+  border: 1px solid rgba(234, 209, 214, 0.3) !important;
+  color: var(--text-primary) !important;
 }
 
 .custom-input:focus {
-    border-color: var(--accent-color) !important;
-    box-shadow: 0 0 0 0.25rem rgba(210, 142, 157, 0.25) !important;
+  border-color: var(--accent-color) !important;
+  box-shadow: 0 0 0 0.25rem rgba(210, 142, 157, 0.25) !important;
 }
 
 /* FOOTER */
 .hover-link {
-    color: var(--accent-color) !important;
-    transition: color 0.2s ease;
+  color: var(--accent-color) !important;
+  transition: color 0.2s ease;
 }
+
 .hover-link:hover {
-    color: var(--border-color) !important;
+  color: var(--border-color) !important;
 }
 
 .max-w-xl {
-    max-width: 540px;
+  max-width: 540px;
 }
